@@ -50,3 +50,7 @@ Commands:
 - Engine plays **Black**
 - Search depth is set in `src/main.c` with `ENGINE_DEPTH`
 
+
+## Screenshot
+
+![Screenshot](Screenshot.png)
